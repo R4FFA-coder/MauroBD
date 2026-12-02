@@ -13,15 +13,6 @@ public class App extends Application { // Classe App que herda a classe Applicat
         btn.setOnAction(event -> System.out.println("Adicionado: Rafael Reis de Lima Araújo")); /* escutar se um evento como click do mouse aconteceu no botão, como eventhandler só tem um evento, usa se funcao
         lambda 'event -> System.Out.Println(""); */
 
-        Label resposta = new Label();
-
-
-
-        // criando componentes na memoria
-        Label instrucao = new Label("Digite seu nome: ");
-        TextField campoNome = new TextField();
-        campoNome.setPromptText("Ex: Rafael"); // texto fantasma como exemplo
-
         // Criando o nodo root e o Scene
         StackPane root = new StackPane(); // Container root que onde os elementos sao criados, todos os nodes filhos herdam do nodo rcleaoot
         root.getChildren().add(btn); // retorna a lista de nós existente e adiciona o objeto btn dentro do container
